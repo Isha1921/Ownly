@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+numpy
+opencv-python
+pytesseract
+spacy
+python-multipart
+python-dotenv
